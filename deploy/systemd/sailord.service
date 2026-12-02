@@ -1,0 +1,15 @@
+[Unit]
+Description=sailor: Go code graph daemon for code navigation (sailord)
+Documentation=https://github.com/n3rio/sailor
+
+[Service]
+Type=simple
+ExecStart=%h/go/bin/sailord
+Restart=on-failure
+RestartSec=5
+# Indexing is background work: keep it out of the way of editors and builds.
+Nice=10
+IOSchedulingClass=idle
+
+[Install]
+WantedBy=default.target

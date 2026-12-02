@@ -1,0 +1,23 @@
+# Binaries (at root only)
+/sailor
+/sailord
+*.exe
+
+# SQLite index (generated)
+*.db
+*.db-shm
+*.db-wal
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config (if any)
+*.local.yaml
+*.local.json
